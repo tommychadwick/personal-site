@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio site for Thomas Chadwick, an embedded systems engineer with a degree in computer science."
+    />
+    <title>Thomas Chadwick | Computer Science</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="Thomas Chadwick home">TC<span>.</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a class="nav-contact" href="#contact">Let's talk</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Embedded Systems Engineer · Salt Lake City</p>
+          <h1 id="hero-title">Building useful things at the intersection of <em>software</em> and hardware.</h1>
+          <p class="intro">
+            I’m Thomas Chadwick, an Embedded Systems Engineer with a degree in Computer Science.
+            I enjoy turning technical problems into thoughtful, practical experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">See my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#resume">View Resume <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="profile-photo">
+          <img src="profile.jpg" alt="Portrait of Thomas Chadwick" />
+          <figcaption>Thomas Chadwick<br /><span>Embedded Systems Engineer</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="project-section section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-title">Projects with a purpose.</h2>
+          </div>
+          <p class="section-note">A few things I’ve designed, programmed, and brought to life.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-visual wenav-visual">
+              <img src="wenav-cover.jpg" alt="Thomas Chadwick wearing the WeNav assistive navigation prototype" />
+            </div>
+            <div class="project-content">
+              <p class="project-number">01 / Capstone</p>
+              <h3>WeNav</h3>
+              <p>
+                Senior capstone project directed at aiding visually impaired people with navigation without hands-on caregiver 
+                assistance. My primary role in the project is as a hardware engineer, designing the system architecture, managing
+                assembly of the wearable device and writing firmware code that interacts with our app. Recently my team and I 
+                presented our project to judges and industry specialists during Demo Day and received a lot of feedback. 
+                Although we didn't place in the top three teams, we notably received a choice award from Sandia National 
+                Laboratories as their favorite project.
+              </p>
+              <ul class="tag-list" aria-label="WeNav technologies">
+                <li>Hardware design</li><li>Prototyping</li><li>Accessibility</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual recipe-visual" aria-hidden="true">
+              <div class="recipe-window"><div class="window-bar"></div><div class="recipe-lines"><i></i><i></i><i></i><i></i></div></div>
+            </div>
+            <div class="project-content">
+              <p class="project-number">02 / Web development</p>
+              <h3>Cookbook App</h3>
+              <p>A recipe-focused web project that pairs clean front-end design with structured data and useful interactions.</p>
+              <ul class="tag-list" aria-label="Cookbook technologies">
+                <li>HTML &amp; CSS</li><li>JavaScript</li><li>MongoDB</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual code-visual" aria-hidden="true">
+              <img src="sprite-animator-cover.png" alt="Main screen of 2D sprite editor app" />
+            </div>
+            <div class="project-content">
+              <p class="project-number">03 / Desktop application</p>
+              <h3>C++ Sprite Editor &amp; Animator</h3>
+              <p>A desktop sprite editor and animator built in Qt Creator for creating and previewing 2D animation assets.</p>
+              <ul class="tag-list" aria-label="Technical interests">
+                <li>C++</li><li>Qt Creator</li><li>Desktop UI</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section section" id="about" aria-labelledby="about-title">
+        <div class="about-stamp" aria-hidden="true">
+          <img src="just-be-a-rock.jpg" alt="Movie scene poster with 'Just be a Rock' quote" />
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">I like the moment a difficult problem starts to make sense.</h2>
+          <p>
+            My interest in computer science comes from its mix of logic and creativity. Whether I’m debugging a program,
+            assembling hardware, or refining a design, I enjoy the process of making an idea work in the real world.
+          </p>
+          <p>
+            Outside of tinkering with projects, I value minfullness, excercise, and balance. Sometimes just sitting with a
+            problem is the best way to solve it. 
+          </p>
+          <p>
+
+          </p>
+        </div>
+      </section>
+
+      <section class="resume-section section" id="resume" aria-labelledby="resume-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2 id="resume-title">Resume snapshot.</h2>
+          </div>
+          <p class="section-note">Interested in working together? Get the quick version here.</p>
+        </div>
+        <div class="resume-grid">
+          <article class="resume-card">
+            <p class="resume-label">Education</p>
+            <h3>University of Utah</h3>
+            <p>B.S., Computer Science</p>
+            <span>2024 – 2026</span>
+            <h3>University of Maryland</h3>
+            <p>Computer Science</p>
+            <span>2022 – 2024</span>
+          </article>
+          <article class="resume-card">
+            <p class="resume-label">Skills</p>
+            <div class="skill-groups">
+              <p><strong>Languages</strong> Python, Java, JavaScript, C++, C, C#, Rust, OCaml</p>
+              <p><strong>Tools</strong> Django, Qt Creator, MySQL, MongoDB, Unity, Maya</p>
+              <p><strong>Focus</strong> Software development, hardware prototyping, accessibility</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">Get in touch</p>
+        <h2 id="contact-title">Have an idea?<br /><em>Let’s build it.</em></h2>
+        <div class="contact-links">
+          <a href="mailto:thomas.k.chadwick@gmail.com">thomas.k.chadwick@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="tel:+16508883626">+1 (650) 888-3626 <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="logo" href="#top" aria-label="Back to top">TC<span>.</span></a>
+      <p>Designed and built by Thomas Chadwick.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
